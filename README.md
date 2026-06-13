@@ -1,5 +1,3 @@
-# Engine Blower – PTC Creo Parametric 
-
 ## Project Overview
 3D CAD model of an Engine Blower developed using PTC Creo 
 Parametric. The design focuses on accurate geometry, 
